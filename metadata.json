@@ -1,0 +1,8 @@
+{
+  "name": "Shree Kirana Wholesale — Billing Counter",
+  "description": "Wholesale kirana billing counter with camera barcode scanner (EAN-13, EAN-8, UPC-A, UPC-E), product database, automatic billing, and invoice generation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
